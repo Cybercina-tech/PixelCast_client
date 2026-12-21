@@ -1,0 +1,17 @@
+node_modules/
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+dist/
+build/
+.nuxt/
+.next/
+.output/
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.sqlite3
+*.log
+.DS_Store
